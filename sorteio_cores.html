@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sorteio de Cores</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background: #f2f2f2;
+      text-align: center;
+    }
+    h1 {
+      margin-bottom: 20px;
+    }
+    #resultado {
+      font-size: 2rem;
+      margin-top: 20px;
+      padding: 10px 20px;
+      border-radius: 10px;
+      background: white;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    button {
+      padding: 12px 20px;
+      font-size: 1rem;
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      background: #4A74FF;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <h1>Sorteio de Cores</h1>
+  <button onclick="sortear()">Sortear Cor</button>
+  <div id="resultado">Clique para sortear</div>
+
+  <script>
+    const cores = [
+      "Vermelho", "Rosa", "Lilás", "Azul",
+      "Verde", "Amarelo", "Preto", "Branco"
+    ];
+
+    function sortear() {
+      const sorteada = cores[Math.floor(Math.random() * cores.length)];
+      document.getElementById("resultado").textContent = sorteada;
+    }
+  </script>
+</body>
+</html>
